@@ -24,9 +24,9 @@
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Frequentist vs. Bayesian Statistics: Two Ways to Think About Uncertainty](https://medium.com/@marketingdatascience/frequentist-vs-bayesian-statistics-two-ways-to-think-about-uncertainty-072eba355232?source=rss-3e624457f65a------2)
 - [The Science of Networking: A Marketer’s Introduction to Graph Theory](https://medium.com/@marketingdatascience/the-science-of-networking-a-marketers-introduction-to-graph-theory-32f9a0fa6641?source=rss-3e624457f65a------2)
 - [Style, Substance, and Statistics](https://medium.com/@marketingdatascience/style-substance-and-statistics-0cba367b6c20?source=rss-3e624457f65a------2)
 - [An Introduction to Gradient Descent: How Machines Learn by Walking Downhill](https://medium.com/@marketingdatascience/an-introduction-to-gradient-descent-how-machines-learn-by-walking-downhill-0821eb4fdb1f?source=rss-3e624457f65a------2)
 - [Loss Functions for Marketers: How Models Decide What “Wrong” Means](https://medium.com/@marketingdatascience/loss-functions-for-marketers-how-models-decide-what-wrong-means-1e66a55bc825?source=rss-3e624457f65a------2)
-- [Objective Functions for Marketers: How Models Decide What “Best” Means](https://medium.com/@marketingdatascience/objective-functions-for-marketers-how-models-decide-what-best-means-b737f1705d6b?source=rss-3e624457f65a------2)
 <!-- BLOG-POST-LIST:END -->
